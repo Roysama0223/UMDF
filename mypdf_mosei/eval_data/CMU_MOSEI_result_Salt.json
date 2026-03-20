@@ -1,0 +1,1122 @@
+[
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.8355870358446018
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.8355870358446018
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.8355870358446018
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 1.5,
+    "test_acc": 0.7769907705516205
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 1.5,
+    "test_acc": 0.7724833655290835
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 1.5,
+    "test_acc": 0.7714101738570509
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 3.0,
+    "test_acc": 0.6980038634900193
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 3.0,
+    "test_acc": 0.6934964584674823
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 3.0,
+    "test_acc": 0.6928525434642627
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.8375187808542606
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.8375187808542606
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.8375187808542606
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 1.5,
+    "test_acc": 0.7827860055805967
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 1.5,
+    "test_acc": 0.7701223438506117
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 1.5,
+    "test_acc": 0.7765614938828075
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 3.0,
+    "test_acc": 0.7263361236316807
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 3.0,
+    "test_acc": 0.7147456535737282
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 3.0,
+    "test_acc": 0.7190384202618587
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 1.5,
+    "test_acc": 0.7832152822494097
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 1.5,
+    "test_acc": 0.76776132217214
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 3.0,
+    "test_acc": 0.7325606353294698
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 3.0,
+    "test_acc": 0.7203262502682979
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 3.0,
+    "test_acc": 0.7271946769693067
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.8373041425198541
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.8373041425198541
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.8373041425198541
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.8336552908349432
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.8336552908349432
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.8336552908349432
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 1.5,
+    "test_acc": 0.7645417471560421
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 1.5,
+    "test_acc": 0.7527366387636832
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 1.5,
+    "test_acc": 0.7632539171496029
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 3.0,
+    "test_acc": 0.7385705086928526
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 3.0,
+    "test_acc": 0.7233311869499892
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 3.0,
+    "test_acc": 0.733848465335909
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.8370895041854475
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.8370895041854475
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.8302210774844387
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.8302210774844387
+  },
+  {
+    "name": "CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.8302210774844387
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.32195750160978753
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.32195750160978753
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.32195750160978753
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5063318308649924
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5063318308649924
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5063318308649924
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49688774415110537
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.49688774415110537
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.49688774415110537
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4928096157973814
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4928096157973814
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4928096157973814
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5142734492380339
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5142734492380339
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5142734492380339
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5140588109036274
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5140588109036274
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5140588109036274
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4891607641124705
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4891607641124705
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4891607641124705
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4855119124275596
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4855119124275596
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4855119124275596
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5039708091865207
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5039708091865207
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5039708091865207
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5031122558488946
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5031122558488946
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5031122558488946
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5018244258424555
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5018244258424555
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5018244258424555
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5037561708521142
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5037561708521142
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5037561708521142
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5035415325177076
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5035415325177076
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5035415325177076
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49216570079416183
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.49216570079416183
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.49216570079416183
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5033268941833011
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5033268941833011
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5033268941833011
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5046147241897403
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5046147241897403
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5046147241897403
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.502468340845675
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.502468340845675
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.502468340845675
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.506117192530586
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.506117192530586
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.506117192530586
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5050440008585534
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5050440008585534
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5050440008585534
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4983902124919511
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4983902124919511
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4983902124919511
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49152178579094224
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.49152178579094224
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.49152178579094224
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.48959004078128354
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.48959004078128354
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.48959004078128354
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49581455247907275
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.49581455247907275
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.49581455247907275
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49195106245975534
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.49195106245975534
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.49195106245975534
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.48787293410603133
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.48787293410603133
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.48787293410603133
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4885168491092509
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4885168491092509
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4885168491092509
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4865851040995922
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4865851040995922
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4865851040995922
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.493453530800601
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4936681691350075
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49688774415110537
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49817557415754454
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4994634041639837
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5003219575016098
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5009658725048294
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5013951491736424
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5011805108392359
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5093367675466839
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5091221292122773
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5080489375402447
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5089074908778708
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5095514058810904
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5099806825499034
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5097660442154969
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5074050225370251
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5093367675466839
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5093367675466839
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.5022537025112686
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5022537025112686
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5022537025112686
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.5089074908778708
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.5089074908778708
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.040137368534020175
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.040137368534020175
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.040137368534020175
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.48358016741790083
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.48358016741790083
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.48358016741790083
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.4805752307362095
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.4805752307362095
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.4805752307362095
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.493453530800601
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.493453530800601
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.49989268083279675
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 2,
+    "noise": 0.0,
+    "test_acc": 0.49989268083279675
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 3,
+    "noise": 0.0,
+    "test_acc": 0.49989268083279675
+  },
+  {
+    "name": "CMU_MOSEI_acc7_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test",
+    "method": "latefusion_pdf_pdf",
+    "seed": 1,
+    "noise": 0.0,
+    "test_acc": 0.501609787508049
+  }
+]

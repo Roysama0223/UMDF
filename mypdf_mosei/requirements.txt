@@ -1,0 +1,58 @@
+boto3==1.36.5
+botocore==1.36.5
+Brotli @ file:///home/conda/feedstock_root/build_artifacts/brotli-split_1725267488082/work
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1734380492396/work/certifi
+cffi @ file:///home/conda/feedstock_root/build_artifacts/cffi_1725571112467/work
+charset-normalizer @ file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1735929714516/work
+contourpy==1.2.1
+cycler==0.12.1
+Cython==3.0.12
+filelock @ file:///home/conda/feedstock_root/build_artifacts/filelock_1737517818712/work
+fonttools==4.57.0
+fsspec==2024.12.0
+gmpy2 @ file:///home/conda/feedstock_root/build_artifacts/gmpy2_1733462549337/work
+h2 @ file:///home/conda/feedstock_root/build_artifacts/h2_1733298745555/work
+hpack @ file:///home/conda/feedstock_root/build_artifacts/hpack_1737618293087/work
+hyperframe @ file:///home/conda/feedstock_root/build_artifacts/hyperframe_1737618333194/work
+idna @ file:///home/conda/feedstock_root/build_artifacts/idna_1733211830134/work
+importlib_resources==6.5.2
+Jinja2 @ file:///home/conda/feedstock_root/build_artifacts/jinja2_1734823942230/work
+jmespath==1.0.1
+joblib==1.4.2
+kiwisolver==1.4.7
+MarkupSafe @ file:///home/conda/feedstock_root/build_artifacts/markupsafe_1733219680183/work
+matplotlib==3.8.4
+mpmath @ file:///home/conda/feedstock_root/build_artifacts/mpmath_1733302684489/work
+MultiScaleDeformableAttention==1.0
+networkx @ file:///home/conda/feedstock_root/build_artifacts/networkx_1698504735452/work
+numpy==1.22.4
+packaging==25.0
+pandas==2.2.3
+pillow==11.2.1
+pycocotools @ git+https://github.com/wjf5203/cocoapi.git@f4299bc785c8d5092025b0114ce13242a73081a7#subdirectory=PythonAPI
+pycparser @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pycparser_1733195786/work
+pyparsing==3.2.3
+PySocks @ file:///home/conda/feedstock_root/build_artifacts/pysocks_1733217236728/work
+python-dateutil==2.9.0.post0
+pytorch-pretrained-bert==0.6.2
+pytz==2025.2
+PyYAML @ file:///home/conda/feedstock_root/build_artifacts/pyyaml_1737454647378/work
+regex==2024.11.6
+requests @ file:///home/conda/feedstock_root/build_artifacts/requests_1733217035951/work
+s3transfer==0.11.2
+scikit-learn==1.0.2
+scipy==1.7.3
+seaborn==0.13.2
+six==1.17.0
+sympy==1.13.1
+threadpoolctl==3.5.0
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+tqdm==4.65.0
+triton==3.1.0
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/typing_extensions_1733188668063/work
+tzdata==2025.2
+urllib3==1.26.20
+zipp==3.21.0
+zstandard==0.23.0

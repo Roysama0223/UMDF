@@ -1,0 +1,77 @@
+ACC2:
+GINI:
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83297 test_acc: 0.83559
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83297 test_acc: 0.83559
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83297 test_acc: 0.83559
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.71002 test_aud_acc: 0.71024 f1: 0.77072 test_acc: 0.77699
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.76632 test_acc: 0.77248
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:1.5 test_txt_acc: 0.74200 test_vis_acc: 0.70895 test_aud_acc: 0.71024 f1: 0.76380 test_acc: 0.77141
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:3.0 test_txt_acc: 0.61172 test_vis_acc: 0.70981 test_aud_acc: 0.71024 f1: 0.70407 test_acc: 0.69800
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:3.0 test_txt_acc: 0.62803 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.69914 test_acc: 0.69350
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:3.0 test_txt_acc: 0.61022 test_vis_acc: 0.71024 test_aud_acc: 0.71024 f1: 0.69761 test_acc: 0.69285
+
+DU:
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83398 test_acc: 0.83752
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83398 test_acc: 0.83752
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83398 test_acc: 0.83752
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.71002 test_aud_acc: 0.71024 f1: 0.76555 test_acc: 0.78279
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.75212 test_acc: 0.77012
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:1.5 test_txt_acc: 0.74200 test_vis_acc: 0.70895 test_aud_acc: 0.71024 f1: 0.75839 test_acc: 0.77656
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:3.0 test_txt_acc: 0.61172 test_vis_acc: 0.70981 test_aud_acc: 0.71024 f1: 0.71645 test_acc: 0.72634
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:3.0 test_txt_acc: 0.62803 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.70296 test_acc: 0.71475
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:3.0 test_txt_acc: 0.61022 test_vis_acc: 0.71024 test_aud_acc: 0.71024 f1: 0.70649 test_acc: 0.71904
+
+pdf：
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83338 test_acc: 0.83752
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83338 test_acc: 0.83752
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83338 test_acc: 0.83752
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.71002 test_aud_acc: 0.71024 f1: 0.76250 test_acc: 0.78322
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.74524 test_acc: 0.76776
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:1.5 test_txt_acc: 0.74200 test_vis_acc: 0.70895 test_aud_acc: 0.71024 f1: 0.75431 test_acc: 0.77656
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:3.0 test_txt_acc: 0.61172 test_vis_acc: 0.70981 test_aud_acc: 0.71024 f1: 0.71539 test_acc: 0.73256
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:3.0 test_txt_acc: 0.62803 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.70253 test_acc: 0.72033
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:3.0 test_txt_acc: 0.61022 test_vis_acc: 0.71024 test_aud_acc: 0.71024 f1: 0.70832 test_acc: 0.72719
+
+gini with rc:
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83314 test_acc: 0.83730
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83314 test_acc: 0.83730
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83314 test_acc: 0.83730
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.71002 test_aud_acc: 0.71024 f1: 0.76250 test_acc: 0.78322
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.74524 test_acc: 0.76776
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:1.5 test_txt_acc: 0.74200 test_vis_acc: 0.70895 test_aud_acc: 0.71024 f1: 0.75431 test_acc: 0.77656
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:3.0 test_txt_acc: 0.61172 test_vis_acc: 0.70981 test_aud_acc: 0.71024 f1: 0.71539 test_acc: 0.73256
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:3.0 test_txt_acc: 0.62803 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.70253 test_acc: 0.72033
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:3.0 test_txt_acc: 0.61022 test_vis_acc: 0.71024 test_aud_acc: 0.71024 f1: 0.70832 test_acc: 0.72719
+
+消融：
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83314 test_acc: 0.83730
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83314 test_acc: 0.83730
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83314 test_acc: 0.83730
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.71002 test_aud_acc: 0.71024 f1: 0.76250 test_acc: 0.78322
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.74524 test_acc: 0.76776
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:1.5 test_txt_acc: 0.74200 test_vis_acc: 0.70895 test_aud_acc: 0.71024 f1: 0.75431 test_acc: 0.77656
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:3.0 test_txt_acc: 0.61172 test_vis_acc: 0.70981 test_aud_acc: 0.71024 f1: 0.71539 test_acc: 0.73256
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:3.0 test_txt_acc: 0.62803 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.70253 test_acc: 0.72033
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:3.0 test_txt_acc: 0.61022 test_vis_acc: 0.71024 test_aud_acc: 0.71024 f1: 0.70832 test_acc: 0.72719
+
+nogc:
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.82711 test_acc: 0.83366
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.82711 test_acc: 0.83366
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.82711 test_acc: 0.83366
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.71002 test_aud_acc: 0.71024 f1: 0.72002 test_acc: 0.76454
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:1.5 test_txt_acc: 0.74608 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.70356 test_acc: 0.75274
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:1.5 test_txt_acc: 0.74200 test_vis_acc: 0.70895 test_aud_acc: 0.71024 f1: 0.71781 test_acc: 0.76325
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:3.0 test_txt_acc: 0.61172 test_vis_acc: 0.70981 test_aud_acc: 0.71024 f1: 0.68462 test_acc: 0.73857
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:3.0 test_txt_acc: 0.62803 test_vis_acc: 0.70959 test_aud_acc: 0.71024 f1: 0.66717 test_acc: 0.72333
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:3.0 test_txt_acc: 0.61022 test_vis_acc: 0.71024 test_aud_acc: 0.71024 f1: 0.67973 test_acc: 0.73385
+
+nosc:
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83167 test_acc: 0.83709
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.83167 test_acc: 0.83709
+
+noall：
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:1 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.82163 test_acc: 0.83022
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:2 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.82163 test_acc: 0.83022
+name:CMU_MOSEI_latefusion_pdf_model_run_df_1_pdf_bz_16_lr_1e-05_wd_1_test seed:3 noise:0.0 test_txt_acc: 0.82657 test_vis_acc: 0.70144 test_aud_acc: 0.71002 f1: 0.82163 test_acc: 0.83022
+
+
