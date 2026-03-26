@@ -10,6 +10,9 @@
 ```bash
 # 主分支保持稳定版本
 git checkout main
+# 拉取最新代码
+git fetch
+git pull origin main
 
 # 每个实验创建独立分支
 git checkout -b exp/multi-task-learning
