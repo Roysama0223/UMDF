@@ -332,6 +332,11 @@ from sklearn.metrics import mean_absolute_error
 from scipy.stats import pearsonr
 from sklearn.metrics import accuracy_score
 from sklearn.metrics import f1_score
+from sklearn.metrics import confusion_matrix
+import matplotlib
+matplotlib.use('Agg')  # 使用非交互式后端
+import matplotlib.pyplot as plt
+import seaborn as sns
 
 flat_predictions = np.concatenate(predictions, axis=0)
 flat_predictions = flat_predictions.flatten()
@@ -382,10 +387,24 @@ print('Total number of learnable parameters: %.1f' % sum(p.numel() for p in mode
 # 获取当前测试时间
 from datetime import datetime
 test_time = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+time_str_for_cm = datetime.now().strftime('%Y-%m-%d %H:%M')  # 用于混淆矩阵文件名
+
+# 从Hyperparameters.json读取learning rate和batch size
+hyper_file = os.path.join(folder, 'Hyperparameters.json')
+if os.path.exists(hyper_file):
+    with open(hyper_file, 'r', encoding='utf-8') as f:
+        hyper_params = json.load(f)
+    learning_rate = hyper_params.get('--learning_rate', 0.001)
+    batch_size = hyper_params.get('--batch_size', 32)
+else:
+    learning_rate = 0.001
+    batch_size = 32
 
 # 构建测试结果字典（转换为Python原生类型）
 results = {
     'test_time': test_time,
+    'learning_rate': float(learning_rate),
+    'batch_size': int(batch_size),
     'Total CC': float(round(cc, 3)),
     'Total MAE': float(round(MAE, 3)),
     'Total Acc': float(round(acc, 4)),
@@ -400,6 +419,41 @@ results = {
 # 确保outputs目录存在
 outputs_dir = os.path.join(folder, 'outputs')
 os.makedirs(outputs_dir, exist_ok=True)
+
+# 七分类混淆矩阵计算和可视化
+SENTIMENT_CLASSES = [
+    "strongly negative",
+    "negative",
+    "weakly negative",
+    "neutral",
+    "weakly positive",
+    "positive",
+    "strongly positive"
+]
+
+# 计算混淆矩阵
+if len(true_polarities7) > 0:
+    cm = confusion_matrix(true_polarities7, pred_polarities7)
+    cm_prob = cm.astype('float') / (cm.sum(axis=1)[:, np.newaxis] + 1e-8)
+
+    cm_df = pd.DataFrame(cm_prob, index=SENTIMENT_CLASSES, columns=SENTIMENT_CLASSES)
+    print("Confusion Matrix (Table):")
+    print(cm_df)
+
+    # 生成时间戳文件名
+    cm_filename = f"MOSEI_7way_test_{time_str_for_cm}.svg"
+    cm_filepath = os.path.join(outputs_dir, cm_filename)
+
+    # 绘制混淆矩阵热力图
+    fig, ax = plt.subplots(figsize=(11, 9))
+    sns.heatmap(cm_prob, annot=True, fmt=".2f", cmap="Blues",
+                xticklabels=SENTIMENT_CLASSES, yticklabels=SENTIMENT_CLASSES, ax=ax)
+    ax.set_xlabel("Prediction")
+    ax.set_ylabel("Ground Truth")
+    ax.set_title("Confusion Matrix")
+    fig.savefig(cm_filepath)
+    plt.close(fig)
+    print(f'Confusion matrix saved to: {cm_filepath}')
 
 # 保存为JSON文件（追加模式）
 json_path = os.path.join(outputs_dir, 'results.json')
@@ -428,7 +482,7 @@ txt_path = os.path.join(outputs_dir, 'results.txt')
 with open(txt_path, 'a', encoding='utf-8') as f:
     f.write('\n')
     f.write('=' * 50 + '\n')
-    f.write(f'Test Time: {test_time}\n')
+    f.write(f'Test Time: {test_time} | LR: {learning_rate} | BS: {batch_size}\n')
     f.write('=' * 50 + '\n')
     f.write(f'Total CC: {results["Total CC"]}\n')
     f.write(f'Total MAE: {results["Total MAE"]}\n')

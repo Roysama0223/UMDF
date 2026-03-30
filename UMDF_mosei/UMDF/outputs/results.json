@@ -22,5 +22,33 @@
     "Accuracy (7 classes)": 0.5399,
     "F1 (7 classes)": 0.5698,
     "Total number of learnable parameters": 6813759
+  },
+  {
+    "test_time": "2026-03-30 21:43:18",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "Total CC": 0.7490000128746033,
+    "Total MAE": 0.557,
+    "Total Acc": 0.8363,
+    "Total F1": 0.8823,
+    "Accuracy without neutral samples": 0.8606,
+    "F1 without neutral samples": 0.8919,
+    "Accuracy (7 classes)": 0.5399,
+    "F1 (7 classes)": 0.5698,
+    "Total number of learnable parameters": 6813759
+  },
+  {
+    "test_time": "2026-03-30 22:02:07",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "Total CC": 0.7490000128746033,
+    "Total MAE": 0.557,
+    "Total Acc": 0.8363,
+    "Total F1": 0.8823,
+    "Accuracy without neutral samples": 0.8606,
+    "F1 without neutral samples": 0.8919,
+    "Accuracy (7 classes)": 0.5399,
+    "F1 (7 classes)": 0.5698,
+    "Total number of learnable parameters": 6813759
   }
 ]
