@@ -387,7 +387,7 @@ print('Total number of learnable parameters: %.1f' % sum(p.numel() for p in mode
 # 获取当前测试时间
 from datetime import datetime
 test_time = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-time_str_for_cm = datetime.now().strftime('%Y-%m-%d %H:%M')  # 用于混淆矩阵文件名
+time_str_for_cm = datetime.now().strftime('%Y-%m-%d %H_%M')  # 用于混淆矩阵文件名
 
 # 从Hyperparameters.json读取learning rate和batch size
 hyper_file = os.path.join(folder, 'Hyperparameters.json')
